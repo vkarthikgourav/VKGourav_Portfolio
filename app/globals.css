@@ -1,0 +1,24 @@
+@import "tailwindcss";
+:root{--bg:#FAF9F6;--card:#fff;--fg:#202020;--muted:#55555f;--line:#e6e3da;--blue:#6650C4;--coral:#E8916B;--yellow:#FFE66D;--mint:#A8DDB5}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--font),system-ui,sans-serif;line-height:1.7;color-scheme:light}
+section{padding:5rem 0;scroll-margin-top:4rem;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(2.6rem,8vw,5rem);font-weight:800;line-height:1.05;letter-spacing:-.03em}
+h2{font-size:2rem;font-weight:800;margin-bottom:1.5rem}
+h2::before{content:"";display:inline-block;width:.6em;height:.6em;margin-right:.4em;background:var(--coral);border-radius:50% 0 50% 50%}
+a{text-underline-offset:4px}a:hover{text-decoration:underline}
+.btn{display:inline-block;border:2px solid var(--fg);border-radius:99px;padding:.55rem 1.3rem;font-weight:700;transition:transform .2s}.btn:hover{transform:translateY(-2px)}
+.primary{background:#6650C4;border-color:#6650C4;color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1.25rem;overflow:hidden;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:.15rem .75rem;font-size:.875rem}
+input,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:.7rem}
+.move{animation:move 4s linear infinite}.beat{animation:beat 2s ease-in-out infinite}
+.float{animation:float 6s ease-in-out infinite alternate}.scan{animation:scan 4s ease-in-out infinite alternate}
+.spin{animation:spin 24s linear infinite}
+@keyframes move{from{transform:translateX(0)}to{transform:translateX(110px);opacity:0}}
+@keyframes beat{50%{opacity:.3}}
+@keyframes float{to{transform:translateY(12px)}}
+@keyframes scan{to{transform:translateY(60px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
