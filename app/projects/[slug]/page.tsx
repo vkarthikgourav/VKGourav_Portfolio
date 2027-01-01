@@ -15,7 +15,7 @@ export default async function Project(props: Props) {
     <h2 className="mt-8">How it fits together</h2>
     <ol className="list-decimal pl-5">{p.flow.map(x => <li key={x}>{x}</li>)}</ol>
     <h2 className="mt-8">Technology</h2><p>{p.stack.join(", ")}</p>
-    <h2 className="mt-8">Challenges</h2><p>{p.challenge || "[Add a real problem you solved, and why you built this]"}</p>
+    <h2 className="mt-8">Challenges</h2><p>{p.challenge || "Coming soon"}</p>
     <h2 className="mt-8">What I learned</h2><p>{p.learned || "[Add what you learned]"}</p>
     {p.repo && <a className="btn mt-6" href={site.github + p.repo}>View on GitHub</a>}
   </article>;
